@@ -1,0 +1,408 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(rgba(5, 7, 12, 0.75), rgba(5, 7, 12, 0.75)),
+        url(Background/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+    font-size: 2.4em;
+    color: rgb(226, 194, 154);
+    user-select: none;
+}
+
+/* NAV */
+.navigation a {
+    position: relative;
+    font-size: 1.2em;
+    color: rgb(226, 194, 154);
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px;
+}
+
+.navigation a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: rgb(226, 194, 154);
+    border-radius: 5px;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform .5s;
+}
+
+.navigation a:hover::after {
+    transform-origin: left;
+    transform: scaleX(1);
+}
+
+.btnCar-popup {
+    width: 130px;
+    height: 50px;
+    background: transparent;
+    border: 2px solid rgb(226, 194, 154);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: rgb(226, 194, 154);
+    font-weight: 500;
+    margin-left: 40px;
+}
+
+.btnCar-popup:hover {
+    background: rgb(226, 194, 154);
+    color: rgb(31, 19, 4);
+}
+
+/* HERO */
+.header-container {
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+    padding: 40px 100px;
+    gap: 40px;
+}
+
+.header-container img {
+    width: 260px;
+}
+
+.header-container p {
+    color: rgb(226, 194, 154);
+    font-size: 1.55em;
+    font-weight: 600;
+    max-width: 600px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+    font-size: 1.1em;
+    background: transparent;
+    border: 2px solid rgb(226, 194, 154);
+    color: rgb(226, 194, 154);
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(226, 194, 154);
+    color: rgb(25, 15, 2);
+}
+
+/* TÍTULO */
+.pizzas-list {
+    margin-top: 50px;
+    padding: 40px 100px;
+    color: rgb(226, 194, 154);
+}
+
+.pizzas-list h1 {
+    margin-top: 20px;
+    font-size: 4em;
+    text-align: center;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid rgb(226, 194, 154);
+    width: 90%;
+    margin: auto;
+}
+
+/* SLIDER */
+.slider-wrapper {
+    position: relative;
+    width: 100%;
+    margin: 60px 0;
+    padding: 20px 0;
+}
+
+/* Scroll horizontal */
+.productos-scroll {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.productos-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* Contenedor horizontal */
+.productos-container {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* PRODUCTO */
+.pizzas {
+    min-width: 250px;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    color: rgb(226, 194, 154);
+    backdrop-filter: blur(3px);
+    border: 2px solid rgb(226, 194, 154);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 250px;
+}
+
+.pizzas:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.pizzas img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 2px solid rgb(226, 194, 154);
+}
+
+/* Botón interno */
+.pizzas button {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 2px solid rgb(226, 194, 154);
+    color: rgb(226, 194, 154);
+    font-size: 1em;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.pizzas button:hover {
+    background: rgb(226, 194, 154);
+    color: black;
+}
+
+/* FLECHAS */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid rgb(226, 194, 154);
+    color: rgb(226, 194, 154);
+    font-size: 2rem;
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.left {
+    left: -60px;
+}
+
+.right {
+    right: -60px;
+}
+
+.arrow:hover {
+    background: rgb(226, 194, 154);
+    color: black;
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.35);
+    border-top: 2px solid rgb(226, 194, 154);
+    backdrop-filter: blur(8px);
+    margin-top: 80px;
+    color: rgb(226, 194, 154);
+    padding-top: 40px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 40px;
+    padding: 20px 40px 50px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    color: rgb(226, 194, 154);
+    margin-bottom: 15px;
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+.footer-col p,
+.footer-col li,
+.footer-col a {
+    color: rgb(226, 194, 154);
+    font-size: 1.05em;
+    line-height: 1.6em;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-col a:hover {
+    color: white;
+    text-shadow: 0 0 8px rgb(226, 194, 154);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgb(226, 194, 154);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 1em;
+}
+
+/* CARRITO */
+.carrito-popup {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    border-left: 2px solid rgb(226, 194, 154);
+    color: rgb(226, 194, 154);
+    padding: 20px;
+    transition: 0.4s;
+    z-index: 200;
+    backdrop-filter: blur(6px);
+}
+
+.carrito-popup.mostrar {
+    right: 0;
+}
+
+.carrito-contenido h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cerrar-carrito {
+    font-size: 2rem;
+    cursor: pointer;
+    float: right;
+}
+
+#lista-carrito {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#lista-carrito li {
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgb(226, 194, 154);
+    padding-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#vaciar-carrito {
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* ============================= */
+/*        MEDIA QUERIES         */
+/* ============================= */
+
+@media (max-width: 900px) {
+    header {
+        padding: 20px 40px;
+    }
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .header-container img {
+        width: 200px;
+    }
+
+    .pizzas-list {
+        padding: 20px;
+    }
+
+    .productos-scroll {
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .productos-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .pizzas {
+        min-width: 45%;
+        max-width: 45%;
+    }
+
+    /* Flechas dentro */
+    .left, .right {
+        left: 10px;
+        right: 10px;
+        font-size: 1.5rem;
+        padding: 8px 10px;
+    }
+}
+
+/* CELULAR */
+@media (max-width: 480px) {
+
+    .pizzas {
+        min-width: 90%;
+        max-width: 90%;
+    }
+
+    .logo {
+        font-size: 1.8em;
+    }
+}
